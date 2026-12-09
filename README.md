@@ -39,9 +39,9 @@ Inspirations for collecting and displaying content:
 * [D3 Discovery](https://d3-discovery.net/) - finding D3 plugins with ease
   * source: [https://github.com/wbkd/d3-discovery](https://github.com/wbkd/d3-discovery)
 
-## Retired demos
+## Demos no longer available online
 
-The original interactive demos are offline or redirect away from the demo. These references preserve the projects and their source material.
+You can still read about these projects or find their source code below.
 
 * [pix2pix: Image-to-Image Demo source](https://github.com/affinelayer/pix2pix-tensorflow)
 * [SegNet paper](https://arxiv.org/abs/1511.00561) and [source](https://github.com/alexgkendall/caffe-segnet)
