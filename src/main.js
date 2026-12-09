@@ -6,12 +6,6 @@ document.addEventListener('DOMContentLoaded', function () {
 });
 
 
-Vue.component('tag-selector', {
-  props: ['all-tags'],
-  template: document.getElementById('tag-selector'),
-});
-
-
 const app = new Vue({
   el: '#app',
   data: {
