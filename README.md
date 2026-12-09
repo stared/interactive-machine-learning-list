@@ -2,13 +2,11 @@
 
 A collaborative list of interactive Machine Learning, Deep Learning and Statistics websites.
 Started by [Piotr Migdał](https://p.migdal.pl/), but anyone is encouraged to contribute!
-It is a simple no-build Vue.js website:
+It is a static website with no build step:
 
 * [p.migdal.pl/interactive-machine-learning-list/](https://p.migdal.pl/interactive-machine-learning-list/)
 
-Feel invited to Pull Request other interactive visualizations (check [websites.yaml](https://github.com/stared/interactive-machine-learning-list/blob/master/websites.yaml))! :)
-
-...aaand if you want to create such visualizations by yourself, see [In Browser AI](https://inbrowser.ai/).
+To add an interactive visualization, edit [websites.json](websites.json) and open a pull request.
 
 ## What goes there?
 
@@ -27,7 +25,7 @@ Strong preference for open-source solutions (so people can reuse it and learn fr
 * [Explorable Explanations](http://explorabl.es/)
 * [Distill](https://distill.pub/)
 * [Explained Visually](http://setosa.io/ev/)
-* [AI Experiments with Google](https://experiments.withgoogle.com/collection/ai)
+* [Machine Learning Experiments with Google](https://experiments.withgoogle.com/experiments?tag=Machine%20Learning)
 
 ## Inspirations
 
@@ -41,6 +39,19 @@ Inspirations for collecting and displaying content:
 * [D3 Discovery](https://d3-discovery.net/) - finding D3 plugins with ease
   * source: [https://github.com/wbkd/d3-discovery](https://github.com/wbkd/d3-discovery)
 
+## Retired demos
+
+The original interactive demos are offline or redirect away from the demo. These references preserve the projects and their source material.
+
+* [pix2pix: Image-to-Image Demo source](https://github.com/affinelayer/pix2pix-tensorflow)
+* [SegNet paper](https://arxiv.org/abs/1511.00561) and [source](https://github.com/alexgkendall/caffe-segnet)
+* [Caffe project documentation](https://caffe.berkeleyvision.org/)
+* [LSTM Music Maker paper](https://arxiv.org/abs/1803.04439)
+* [OMNI Draw paper](https://arxiv.org/abs/1803.03745)
+* [Celeb Match paper](https://arxiv.org/abs/1803.04062)
+* [Backpropagation in Google's current Machine Learning Crash Course](https://developers.google.com/machine-learning/crash-course/neural-networks/backpropagation)
+* [Seedbank announcement](https://blog.tensorflow.org/2018/07/seedbank-discover-machine-learning.html)
+* [Support Vector Machine Explorer source](https://github.com/plotly/dash-sample-apps/tree/main/apps/dash-svm)
 
 ## Design
 
