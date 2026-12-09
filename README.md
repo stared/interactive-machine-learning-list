@@ -2,7 +2,7 @@
 
 A collaborative list of interactive Machine Learning, Deep Learning and Statistics websites.
 Started by [Piotr Migdał](https://p.migdal.pl/), but anyone is encouraged to contribute!
-It is a simple no-build Vue.js website:
+It is a static website with no build step:
 
 * [p.migdal.pl/interactive-machine-learning-list/](https://p.migdal.pl/interactive-machine-learning-list/)
 

@@ -9,7 +9,6 @@
   <meta property="og:image" content="https://p.migdal.pl/interactive-machine-learning-list/screenshot.png">
   <link rel="icon" href="src/illustration.svg" type="image/svg+xml">
   <link rel="stylesheet" href="src/style.css">
-  <script defer src="src/vendor/vue/vue.min.js"></script>
   <script defer src="src/vendor/js-yaml/js-yaml.min.js"></script>
   <script defer src="src/particles.js"></script>
   <script defer src="src/main.js"></script>
@@ -26,38 +25,32 @@
       <div>
         <p>Add visualizations via <a href="https://github.com/stared/interactive-machine-learning-list/pulls">pull requests</a> or
           <a href="https://twitter.com/intent/tweet?text=A%20collaborative%20list%20of%20interactive%20machine%20learning%20sites&amp;url=https%3A%2F%2Fp.migdal.pl%2Finteractive-machine-learning-list%2F">share the list on Twitter</a>.</p>
-        <div class="tags" aria-label="Filter websites" role="group">
-          <button v-for="tag in allTags" v-if="getTagCount(tag) > 0" :key="tag"
-              type="button" class="tag" :aria-pressed="checkActive(tag)" @click="addRemoveToFilters(tag)">
-            {{ tag }} <small>{{ getTagCount(tag) }}</small>
-          </button>
-        </div>
-        <p v-if="filters.length">
-          {{ filters.length }} {{ filters.length === 1 ? 'filter' : 'filters' }} selected
-          <button type="button" class="tag" @click="clearAllFilters">Clear</button>
+        <div id="filters" class="tags" aria-label="Filter websites" role="group"></div>
+        <p id="selection" hidden>
+          <span role="status"></span>
+          <button type="button" class="tag">Clear</button>
         </p>
+        <p id="catalog-error" role="alert" hidden>The catalog could not be loaded. Please reload the page to try again.</p>
       </div>
     </section>
 
-    <ul class="catalog" aria-label="Websites">
-      <li v-for="website in filteredWebsites" :key="website.name" class="card">
-        <div class="card-preview" :style="website.img ? {backgroundImage: 'url(' + website.img + ')'} : {}">
-          <h2><a :href="website.url">{{ website.name }}</a></h2>
-          <p>by {{ etAl(website.authors) }}</p>
-          <div class="tags" aria-label="Filters for this website" role="group">
-            <button v-for="tag in website.allTags" :key="tag" type="button" class="tag"
-                :aria-pressed="checkActive(tag)" @click="addRemoveToFilters(tag)">{{ tag }}</button>
-          </div>
+    <ul class="catalog" aria-label="Websites"></ul>
+    <template id="website-card">
+      <li class="card">
+        <div class="card-preview">
+          <h2><a></a></h2>
+          <p></p>
+          <div class="tags" aria-label="Filters for this website" role="group"></div>
         </div>
-        <div class="card-details" v-if="website.desc || website.repo || website.writeup">
-          <p v-if="website.desc">{{ website.desc }}</p>
+        <div class="card-details">
+          <p></p>
           <div class="card-links">
-            <a v-if="website.repo" :href="website.repo">Source code</a>
-            <a v-if="website.writeup" :href="website.writeup">Learn more</a>
+            <a class="source">Source code</a>
+            <a class="writeup">Learn more</a>
           </div>
         </div>
       </li>
-    </ul>
+    </template>
   </main>
 
   <footer>
