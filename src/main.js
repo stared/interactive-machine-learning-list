@@ -1,5 +1,3 @@
-particlesJS.load('particles-js', 'src/particlesjs-config.json');
-
 const catalog = document.querySelector('.catalog');
 const cardTemplate = document.querySelector('#website-card');
 const filterBar = document.querySelector('#filters');

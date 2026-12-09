@@ -42,8 +42,6 @@ footer a {
     grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
     gap: 1.5rem;
     align-items: center;
-    position: relative;
-    isolation: isolate;
     max-width: 75rem;
     margin: auto;
     padding: 2rem 1rem;
@@ -54,13 +52,6 @@ footer a {
     width: 100%;
     max-height: 18rem;
     object-fit: contain;
-}
-
-.particles-js-canvas-el {
-    position: absolute;
-    inset: 0;
-    z-index: -1;
-    pointer-events: none;
 }
 
 .tags {

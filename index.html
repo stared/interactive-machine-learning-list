@@ -10,7 +10,6 @@
   <link rel="icon" href="src/illustration.svg" type="image/svg+xml">
   <link rel="stylesheet" href="src/style.css">
   <script defer src="src/vendor/js-yaml/js-yaml.min.js"></script>
-  <script defer src="src/particles.js"></script>
   <script defer src="src/main.js"></script>
 </head>
 <body>
@@ -20,7 +19,7 @@
   </header>
 
   <main id="app">
-    <section class="intro" id="particles-js">
+    <div class="intro">
       <img class="illustration" src="src/illustration.svg" alt="">
       <div>
         <p>Add visualizations via <a href="https://github.com/stared/interactive-machine-learning-list/pulls">pull requests</a> or
@@ -32,7 +31,7 @@
         </p>
         <p id="catalog-error" role="alert" hidden>The catalog could not be loaded. Please reload the page to try again.</p>
       </div>
-    </section>
+    </div>
 
     <ul class="catalog" aria-label="Websites"></ul>
     <template id="website-card">
