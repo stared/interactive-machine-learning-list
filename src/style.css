@@ -219,16 +219,25 @@ footer {
         background-position-x: center;
     }
 }
+@media screen and (max-width: 760px) {
+    .mdl-layout__header-row {
+        height: auto;
+        min-height: 56px;
+        padding: .5rem 16px;
+    }
+
+    .mdl-layout-title {
+        flex-shrink: 1;
+        min-width: 0;
+        line-height: 1.25;
+        white-space: normal;
+    }
+}
+
 @media screen and (max-width: 505px){
     .illustration{
         height: 150px;
         background-position-x: center;
-    }
-    .mdl-layout__header-row{
-        padding: 0 16px;
-    }
-    .mdl-layout-title{
-        text-align: left;
     }
     h2{
         font-size: 30px;
