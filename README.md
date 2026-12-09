@@ -39,6 +39,19 @@ Inspirations for collecting and displaying content:
 * [D3 Discovery](https://d3-discovery.net/) - finding D3 plugins with ease
   * source: [https://github.com/wbkd/d3-discovery](https://github.com/wbkd/d3-discovery)
 
+## Retired demos
+
+The original interactive demos are offline or redirect away from the demo. These references preserve the projects and their source material.
+
+* [pix2pix: Image-to-Image Demo source](https://github.com/affinelayer/pix2pix-tensorflow)
+* [SegNet paper](https://arxiv.org/abs/1511.00561) and [source](https://github.com/alexgkendall/caffe-segnet)
+* [Caffe project documentation](https://caffe.berkeleyvision.org/)
+* [LSTM Music Maker paper](https://arxiv.org/abs/1803.04439)
+* [OMNI Draw paper](https://arxiv.org/abs/1803.03745)
+* [Celeb Match paper](https://arxiv.org/abs/1803.04062)
+* [Backpropagation in Google's current Machine Learning Crash Course](https://developers.google.com/machine-learning/crash-course/neural-networks/backpropagation)
+* [Seedbank announcement](https://blog.tensorflow.org/2018/07/seedbank-discover-machine-learning.html)
+* [Support Vector Machine Explorer source](https://github.com/plotly/dash-sample-apps/tree/main/apps/dash-svm)
 
 ## Design
 
