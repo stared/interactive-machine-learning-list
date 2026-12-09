@@ -7,14 +7,14 @@
   authors: [Zijie Jay Wang, Robert Turko, Omar Shaikh, Haekyu Park, Nilaksh Das, Fred Hohman, Minsuk Kahng, Duen Horng (Polo) Chau]
   tags: [cnn, convnet]
   uses: [demo, tutorial]
-  img: https://i.imgur.com/7FGSR7S.png
+  img: https://poloclub.github.io/cnn-explainer/assets/figures/preview.png
 
 - name: "Deep Recurrent Nets character generation demo"
   desc: "This demo shows usage of the recurrentjs library train RNN and LSTM networks in JavaScript."
   url: https://cs.stanford.edu/people/karpathy/recurrentjs/
   repo: https://github.com/karpathy/recurrentjs
   license: MIT
-  writeup: http://karpathy.github.io/2015/05/21/rnn-effectiveness/
+  writeup: https://karpathy.github.io/2015/05/21/rnn-effectiveness/
   authors: [Andrej Karpathy]
   tags: [rnn, lstm, nlp]
   uses: [demo, library]
@@ -47,7 +47,7 @@
   url: https://cs.stanford.edu/people/karpathy/tsnejs/
   repo: https://github.com/karpathy/tsnejs
   license: MIT
-  writeup: http://karpathy.github.io/2014/07/02/visualizing-top-tweeps-with-t-sne-in-Javascript/
+  writeup: https://karpathy.github.io/2014/07/02/visualizing-top-tweeps-with-t-sne-in-Javascript/
   authors: [Andrej Karpathy]
   tags: [tsne]
   uses: [demo, library]
@@ -88,7 +88,7 @@
 
 - name: "A Neural Network Playground"
   desc: "Interactive visualization of simple neural networks, written in typescript using d3.js."
-  url: http://playground.tensorflow.org/
+  url: https://playground.tensorflow.org/
   repo: https://github.com/tensorflow/playground
   license: Apache
   writeup: ""
@@ -98,7 +98,7 @@
   img: https://playground.tensorflow.org/preview.png
 
 - name: "A visual introduction to machine learning (Part 1)"
-  url: http://www.r2d3.us/visual-intro-to-machine-learning-part-1/
+  url: https://r2d3.us/visual-intro-to-machine-learning-part-1/
   desc: "A demo of using a decision tree algorithm to distinguish houses in New York from houses in San Francisco"
   repo: ""
   license: ""
@@ -106,33 +106,33 @@
   authors: [Stephanie Yee, Tony Chu]
   tags: [decision-tree]
   uses: [demo, tutorial]
-  img: https://www.r2d3.us/static/pages/decision-trees-part-1/preview-en.png
+  img: https://r2d3.us/decision-trees-part-1-preview.png
 
 - name: "A visual introduction to machine learning (Part 2)"
   desc: Model Tuning and the Bias-Variance Tradeoff
-  url: http://www.r2d3.us/visual-intro-to-machine-learning-part-2/
+  url: https://r2d3.us/visual-intro-to-machine-learning-part-2/
   repo: ""
   license: ""
   writeup: ""
   authors: [Stephanie Yee, Tony Chu]
   tags: [decision-tree, overfitting]
   uses: [demo, tutorial]
-  img: https://www.r2d3.us/static/pages/decision-trees-part2-v2/part2-preview-en.png
+  img: https://r2d3.us/decision-trees-part2-v2/part2-preview-en.png
 
 - name: "D3 Graph Theory"
   desc: "Learn graph theory using interactive visualizations made in D3.js."
-  url: https://mrpandey.github.io/d3graphTheory/index.html
+  url: https://d3gt.com/index.html
   repo: https://github.com/mrpandey/d3graphTheory
   license: GPL
   writeup: ""
   authors: [Avinash Pandey]
   tags: [graph]
   uses: [demo, tutorial]
-  img: https://i.imgur.com/MAvlQgj.png
+  img: https://d3gt.com/img/banner.png
 
 - name: "Immersive linear algebra"
   desc: "The world's first linear algebra book with fully interactive figures."
-  url: http://immersivemath.com/ila/index.html
+  url: https://immersivemath.com/ila/index.html
   repo: ""
   license: ""
   writeup: ""
@@ -143,21 +143,21 @@
 
 - name: "Seeing Theory"
   desc: "A visual introduction to probability and statistics"
-  url: http://students.brown.edu/seeing-theory/
+  url: https://seeing-theory.brown.edu/
   repo: https://github.com/seeingtheory/Seeing-Theory
   license: Apache
   writeup: ""
   authors: [Daniel Kunin, Jingru Guo, Tyler Dae Devlin, Daniel Xiang]
   tags: [statistics]
   uses: [tutorial]
-  img: https://students.brown.edu/seeing-theory/img/share/home.png
+  img: https://seeing-theory.brown.edu/img/share/home.png
 
 - name: "tSNE for the Web"
   desc: "TensorFlow.js Powered tSNE Implementation"
   url: https://nicola17.github.io/tfjs-tsne-demo/
   repo: https://github.com/tensorflow/tfjs-tsne
   license: Apache
-  writeup: https://ai.googleblog.com/2018/06/realtime-tsne-visualizations-with.html
+  writeup: https://research.google/blog/realtime-tsne-visualizations-with-tensorflowjs/
   authors: [Nicola Pezzotti, Alexander Mordvintsev, Thomas Hollt, Boudewijn P. F. Lelieveldt, Elmar Eisemann, Anna Vilanova]
   tags: [tsne]
   uses: [demo, tensorflow.js, npm]
@@ -187,7 +187,7 @@
 
 - name: "nlp-compromise"
   desc: "Modest natural-language processing in JavaScript"
-  url: http://compromise.cool/
+  url: https://work.spencermountain.dev/compromise/
   repo: https://github.com/spencermountain/compromise
   license: MIT
   writeup: ""
@@ -205,7 +205,7 @@
   authors: [Jan Hünermann]
   tags: [deep-learning, reinforcement-learning]
   uses: [demo, library]
-  img: https://raw.githubusercontent.com/janhuenermann/neurojs/experimental/images/logo-with-demo.png
+  img: https://raw.githubusercontent.com/janhuenermann/neurojs/master/examples/cars/images/screenshot.png
 
 - name: "DeepForge"
   desc: "A modern development environment for deep learning"
@@ -231,13 +231,13 @@
 
 - name: "Machine learning library for Node.js"
   desc: "Logistic regression, SVM linear and radial, kNN"
-  url: http://joonku.com/project/machine_learning
-  repo: https://github.com/junku901/machine_learning
+  url: https://github.com/junku901/machine_learning
+  repo: ""
   license: MIT
   writeup: ""
   authors: [Joon-Ku Kang]
   tags: [machine-learning]
-  uses: [demo, library, npm]
+  uses: [library, npm]
   img: ""
 
 - name: "Neural Slime Volleyball"
@@ -256,7 +256,7 @@
   url: https://quickdraw.withgoogle.com/
   repo: ""
   license: ""
-  writeup: https://ai.googleblog.com/2017/04/teaching-machines-to-draw.html
+  writeup: https://research.google/blog/teaching-machines-to-draw/
   authors: [hardmaru]
   tags: [deep-learning]
   uses: [game, backend-dependent]
@@ -322,7 +322,7 @@
   url: https://andrewnetwork.github.io/NeuralTitanic/dist/
   repo: https://github.com/Andrewnetwork/NeuralTitanic
   license: MIT
-  writeup: http://kexp.io/intro_tensorflowjs/
+  writeup: https://andrewnetwork.github.io/major/machine-learning/tensorflow/javascript/2018/07/06/tfjsintro.html
   authors: [Andrew Ribeiro]
   tags: [mlp, titanic]
   uses: [demo, tensorflowjs]
@@ -418,14 +418,14 @@
   img: imgs/matrix-decomposition-viz.png
   date: "2017-10-17"
 
-- name: "AI Experiments - Experiments with Google"
-  desc: "AI Experiments is a showcase for simple experiments that make it easier for anyone to start exploring machine learning, through pictures, drawings, language, music, and more."
-  url: https://experiments.withgoogle.com/collection/ai
+- name: "Machine Learning Experiments with Google"
+  desc: "Browse the machine learning projects in the Experiments with Google archive."
+  url: https://experiments.withgoogle.com/experiments?tag=Machine%20Learning
   repo: ""
   license: ""
   writeup: ""
   authors: [Google]
-  tags: [matrix-factorization]
+  tags: [machine-learning]
   uses: [collection]
   img: imgs/experiments-with-google.png
 

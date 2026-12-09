@@ -8,8 +8,6 @@ It is a simple no-build Vue.js website:
 
 Feel invited to Pull Request other interactive visualizations (check [websites.yaml](https://github.com/stared/interactive-machine-learning-list/blob/master/websites.yaml))! :)
 
-...aaand if you want to create such visualizations by yourself, see [In Browser AI](https://inbrowser.ai/).
-
 ## What goes there?
 
 Still I am thinking what is the best criterion.
@@ -27,7 +25,7 @@ Strong preference for open-source solutions (so people can reuse it and learn fr
 * [Explorable Explanations](http://explorabl.es/)
 * [Distill](https://distill.pub/)
 * [Explained Visually](http://setosa.io/ev/)
-* [AI Experiments with Google](https://experiments.withgoogle.com/collection/ai)
+* [Machine Learning Experiments with Google](https://experiments.withgoogle.com/experiments?tag=Machine%20Learning)
 
 ## Inspirations
 
