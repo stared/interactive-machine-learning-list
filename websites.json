@@ -12,6 +12,40 @@
     "img": "https://poloclub.github.io/cnn-explainer/assets/figures/preview.png"
   },
   {
+    "name": "Transformer Explainer",
+    "desc": "Change the prompt and sampling settings, then follow how GPT-2 uses attention to predict the next token.",
+    "url": "https://poloclub.github.io/transformer-explainer/",
+    "repo": "https://github.com/poloclub/transformer-explainer",
+    "license": "MIT",
+    "writeup": "https://arxiv.org/abs/2408.04619",
+    "authors": ["Aeree Cho","Grace C. Kim","Alexander Karpekov","Alec Helbling","Zijie J. Wang","Seongmin Lee","Benjamin Hoover","Duen Horng (Polo) Chau"],
+    "tags": ["transformer","llm","nlp"],
+    "uses": ["demo","tutorial"],
+    "img": "https://poloclub.github.io/transformer-explainer/preview/summary.png"
+  },
+  {
+    "name": "Which ML Are You?",
+    "desc": "Draw a decision boundary and see how it changes accuracy, precision, and recall.",
+    "url": "https://p.migdal.pl/which-ml-are-you/#/lvl/1",
+    "repo": "https://github.com/stared/which-ml-are-you",
+    "license": "MIT",
+    "authors": ["Piotr Migdał","Kasia Kańska"],
+    "tags": ["classification","evaluation"],
+    "uses": ["game","tutorial"]
+  },
+  {
+    "name": "Image Kernels",
+    "desc": "Edit a 3×3 image kernel and see how convolution blurs, sharpens, or detects edges.",
+    "url": "https://setosa.io/ev/image-kernels/",
+    "repo": "https://github.com/vicapow/explained-visually/tree/master/client/explanations/image-kernels",
+    "license": "MIT",
+    "authors": ["Victor Powell"],
+    "tags": ["convolution","image-processing"],
+    "uses": ["demo","tutorial"],
+    "img": "https://setosa.io/ev/image-kernels/fb-thumb.png",
+    "date": "2015-01-29"
+  },
+  {
     "name": "Deep Recurrent Nets character generation demo",
     "desc": "This demo shows usage of the recurrentjs library train RNN and LSTM networks in JavaScript.",
     "url": "https://cs.stanford.edu/people/karpathy/recurrentjs/",
