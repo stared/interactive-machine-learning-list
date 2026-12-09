@@ -381,7 +381,7 @@
   url: https://ml5js.org/
   repo: https://github.com/ml5js/ml5-library
   license: MIT
-  writeup: https://towardsdatascience.com/introduction-to-ml5-js-3fe51d6a4661
+  writeup: https://docs.ml5js.org/
   authors: [NYU ITP teachers, residents and students]
   tags: [machine-learning, tensorflowjs]
   uses: [tutorial, demo, library]
@@ -389,10 +389,10 @@
 
 - name: "Drum Patterns from Latent Space"
   desc: "A latent explorable space with some recognizable genre areas."
-  url: http://altsoph.com/pp/dsp/map.html#
+  url: https://altsoph.com/pp/dsp/map.html
   repo: https://github.com/altsoph/drum_space
   license: MIT
-  writeup: https://towardsdatascience.com/drum-patterns-from-latent-space-23d59dd9d827
+  writeup: https://computationalcreativity.net/iccc20/papers/006-iccc20.pdf
   authors: [Aleksey Tikhonov]
   tags: [music, latent]
   uses: [demo]
