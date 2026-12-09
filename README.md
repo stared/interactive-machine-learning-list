@@ -6,7 +6,7 @@ It is a static website with no build step:
 
 * [p.migdal.pl/interactive-machine-learning-list/](https://p.migdal.pl/interactive-machine-learning-list/)
 
-Feel invited to Pull Request other interactive visualizations (check [websites.yaml](https://github.com/stared/interactive-machine-learning-list/blob/master/websites.yaml))! :)
+To add an interactive visualization, edit [websites.json](websites.json) and open a pull request.
 
 ## What goes there?
 

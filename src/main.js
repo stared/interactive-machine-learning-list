@@ -46,9 +46,9 @@ function makeCard(website, tags) {
 }
 
 async function loadCatalog() {
-  const response = await fetch('websites.yaml');
+  const response = await fetch('websites.json');
   if (!response.ok) throw new Error('Catalog request failed with status ' + response.status);
-  const websites = jsyaml.load(await response.text());
+  const websites = await response.json();
   const selected = new Set();
   const cards = websites.map(website => {
     const tags = [...new Set([...(website.tags || []), ...(website.uses || []), website.license].filter(Boolean))];
