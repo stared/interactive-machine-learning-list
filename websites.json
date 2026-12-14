@@ -476,7 +476,7 @@
   "desc": "Play a Jeopardy!-style game with an LLM to see why high confidence, P(Y | X), is not the same as relevance. Further, see how relevance and probability separate right from wrong statements across 27 large language models.",
   "url": "https://savcisens.com/argstr/",
   "repo": "https://github.com/carlomarxdk/argument-strength-at-scale",
-  "license": "CC-BY-4.0",
+  "license": "MIT",
   "writeup": "https://arxiv.org/abs/2612.12407",
   "authors": ["Germans Savcisens", "Branden Fitelson", "Tina Eliassi-Rad"],
   "tags": ["llm", "nlp", "bayesian", "statistics"],
