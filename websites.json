@@ -1,5 +1,13 @@
 [
   {
+    "name": "RAG Top-K Lab",
+    "desc": "Change the number of retrieved passages from two to three to five and see when a warranty answer misses an exclusion or includes irrelevant details.",
+    "url": "https://learn.nexorazentrix.com/pages/rag-architecture#lab",
+    "authors": ["NexoraZentrix"],
+    "tags": ["rag","retrieval","llm"],
+    "uses": ["demo","tutorial"]
+  },
+  {
     "name": "CNN Explainer",
     "desc": "An interactive visualization system designed to help non-experts learn about Convolutional Neural Networks (CNNs)",
     "url": "https://poloclub.github.io/cnn-explainer/",
