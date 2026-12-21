@@ -470,5 +470,14 @@
     "uses": ["demo"],
     "img": "imgs/drum_space.png",
     "date": "2019-03-10"
+  },
+  {
+    "name": "Lowpoint",
+    "desc": "A browser coding game about optimisation: you write Python for survey probes on a planet whose ground is a loss function, and learn gradient descent, momentum, Adam, saddle points and annealing by finding the low ground.",
+    "url": "https://learnmlbydoing.dev/lowpoint",
+    "authors": ["LearnMLByDoing"],
+    "tags": ["optimization", "gradient-descent", "game"],
+    "uses": ["tutorial", "demo"],
+    "img": "imgs/lowpoint.png"
   }
 ]
