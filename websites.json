@@ -470,5 +470,17 @@
     "uses": ["demo"],
     "img": "imgs/drum_space.png",
     "date": "2019-03-10"
+  },
+  {
+    "name": "llm-knobs",
+    "desc": "Interactive 3D lessons on how LLMs run: sampling, KV cache, speculative decoding, quantization, mixture of experts and RoPE. In English, Thai and Chinese.",
+    "url": "https://fournarin.github.io/llm-knobs/",
+    "repo": "https://github.com/fournarin/llm-knobs",
+    "license": "MIT",
+    "writeup": "",
+    "authors": ["Narinthon Yangngam"],
+    "tags": ["llm","transformer","inference"],
+    "uses": ["tutorial","demo"],
+    "img": "https://raw.githubusercontent.com/fournarin/llm-knobs/main/docs/social-preview.png"
   }
 ]
